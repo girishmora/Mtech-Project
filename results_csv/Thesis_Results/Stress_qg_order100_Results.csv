@@ -1,0 +1,3 @@
+Graph,Algorithm,Vertices,Edges,Colors,Recolorings,Time_ms,Valid,Avg_Update_Time_ms
+qg.order100,SmallBucket,10000,990000,184,832521,90209.2,YES,0.091120
+qg.order100,BigBucket,10000,990000,139,1156623,96374.5,YES,0.097348

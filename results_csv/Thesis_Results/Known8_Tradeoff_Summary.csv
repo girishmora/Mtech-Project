@@ -1,0 +1,6 @@
+Algorithm,AvgColorRatio,AvgRecoloringsPerUpdate
+DC-Orient,1.038333,9.505225
+SmallBucket,1.647386,0.850724
+BigBucket,1.562579,1.207479
+SmallBucket_Hybrid,1.615663,0.849609
+BigBucket_Hybrid,1.579337,1.207387
